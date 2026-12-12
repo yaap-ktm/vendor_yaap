@@ -24,7 +24,7 @@ PRODUCT_PACKAGES += \
 # YAAP packages
 PRODUCT_PACKAGES += \
     AvatarPicker \
-    Camera2 \
+    Camera \
     ExactCalculator \
     LMOSystemUIClock \
     YASR \
