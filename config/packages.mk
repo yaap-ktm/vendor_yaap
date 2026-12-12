@@ -10,18 +10,7 @@ PRODUCT_PACKAGES += \
     libsepol \
     nano \
     setcap \
-    strace \
     vim
-
-# Openssh
-PRODUCT_PACKAGES += \
-    scp \
-    sftp \
-    ssh \
-    sshd \
-    sshd_config \
-    ssh-keygen \
-    start-ssh
 
 # Filesystems tools
 PRODUCT_PACKAGES += \
@@ -34,19 +23,13 @@ PRODUCT_PACKAGES += \
 
 # YAAP packages
 PRODUCT_PACKAGES += \
-    Aperture \
     AvatarPicker \
-    Camelot \
-    Canvas \
+    Camera2 \
     ExactCalculator \
-    Glimpse \
     LMOSystemUIClock \
-    MatLog \
-    Twelve \
     YASR \
     Seedvault \
     OmniJaws \
-    OpenDelta \
     Ripple \
     Panic
 

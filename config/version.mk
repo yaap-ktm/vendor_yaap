@@ -27,8 +27,7 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
   ro.yaap.buildtype=$(YAAP_BUILDTYPE) \
   ro.yaap.fingerprint=$(ROM_FINGERPRINT) \
   ro.yaap.version=$(YAAP_VERSION) \
-  ro.yaap.device=$(YAAP_BUILD) \
-  ro.modversion=$(YAAP_VERSION)
+  ro.yaap.device=$(YAAP_BUILD)
 
 # Signing
 ifneq (eng,$(TARGET_BUILD_VARIANT))
