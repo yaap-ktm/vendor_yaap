@@ -30,6 +30,7 @@ PRODUCT_PACKAGES += \
     YASR \
     Seedvault \
     OmniJaws \
+    OpenDelta \
     Ripple \
     Panic
 
