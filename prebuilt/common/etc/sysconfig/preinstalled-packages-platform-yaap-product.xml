@@ -31,8 +31,8 @@
         <install-in user-type="PROFILE" />
         <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
     </install-in-user-type>
-    <!-- GrapheneOS Camera -->
-    <install-in-user-type package="app.grapheneos.camera">
+    <!-- Fossify Camera -->
+    <install-in-user-type package="org.fossify.camera">
         <install-in user-type="FULL" />
         <install-in user-type="PROFILE" />
         <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
