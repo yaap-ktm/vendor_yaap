@@ -48,7 +48,7 @@ isOfficial=1
 if [[ $FORCE_JSON == 1 ]]; then
     echo -e "${GREEN}Forced generation of json${NC}"
 else
-    if [[ $file_name == *"${NON_OFFICIAL_TAG}"* ]]; then
+    if [[ $file_name == *"${NON_OFFICIAL_TAG}"* || $file_name == *"UNOFFICIAL"* ]]; then
         isOfficial=0
     fi
 fi
